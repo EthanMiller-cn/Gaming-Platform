@@ -1,0 +1,133 @@
+/* ============ 响应式：桌面 / 平板 / 手机横屏 / 手机竖屏 ============ */
+
+/* 中等桌面 / 平板横屏 */
+@media (max-width: 1180px) {
+  :root { --tile: 88px; --tile-gap: 13px; --pad-x: 30px; }
+  #game-logo { height: 72px; }
+  #game-wordmark .wm-title { font-size: 38px; }
+  #game-title { font-size: 24px; }
+}
+
+/* 平板 / 小屏横屏 */
+@media (max-width: 900px) {
+  :root { --tile: 74px; --tile-gap: 11px; --pad-x: 22px; }
+  #mainnav { gap: 20px; }
+  .nav-tab { font-size: 15px; }
+  #game-title { font-size: 21px; }
+  #game-tagline { font-size: 12.5px; }
+  #game-logo { height: 58px; margin-bottom: 10px; }
+  #game-wordmark { margin-bottom: 10px; }
+  #game-wordmark .wm-title { font-size: 32px; letter-spacing: 2px; }
+  #game-wordmark .wm-sub { font-size: 12px; letter-spacing: 4px; margin-top: 6px; }
+  #game-desc { font-size: 13px; }
+  #game-actions { margin-top: 14px; gap: 10px; }
+  .btn-primary { padding: 10px 24px; font-size: 14px; }
+  .btn-pill { padding: 9px 16px; font-size: 13px; }
+  .btn-icon-pill { width: 40px; height: 40px; }
+  #game-meta { margin-top: 11px; }
+  .card-grid { grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 15px; }
+}
+
+/* 手机横屏：尽量保留主机界面比例 */
+@media (max-height: 500px) and (orientation: landscape) {
+  :root { --tile: 58px; --tile-gap: 10px; --pad-x: 18px; }
+  #app { padding-top: calc(8px + var(--safe-t)); padding-bottom: calc(6px + var(--safe-b)); }
+  #topbar { height: 38px; }
+  .nav-tab { font-size: 14px; padding: 5px 2px; }
+  #mainnav { gap: 16px; }
+  .icon-btn { width: 32px; height: 32px; }
+  #avatar { width: 28px; height: 28px; font-size: 12px; }
+  #clock { font-size: 13px; min-width: 44px; }
+  #tile-row-wrap { margin-top: 2px; }
+  #tile-row { padding: 14px 18px; margin-left: -18px; margin-right: -18px; }
+  .tile { border-radius: 10px; }
+  #game-title-line { margin-top: 6px; min-height: 26px; }
+  #game-title { font-size: 17px; }
+  #game-tagline { font-size: 11px; }
+  #game-info { max-width: 62%; }
+  #game-logo { height: 40px; margin-bottom: 6px; }
+  #game-wordmark { margin-bottom: 6px; }
+  #game-wordmark .wm-title { font-size: 26px; letter-spacing: 1.5px; }
+  #game-wordmark .wm-sub { font-size: 10.5px; letter-spacing: 3px; margin-top: 4px; }
+  #game-wordmark .wm-sub::before { width: 14px; }
+  #game-desc { font-size: 11.5px; -webkit-line-clamp: 1; }
+  #game-actions { margin-top: 9px; gap: 8px; }
+  .btn-primary { padding: 8px 20px; font-size: 13px; }
+  .btn-pill { padding: 7px 14px; font-size: 12px; }
+  .btn-icon-pill { width: 34px; height: 34px; }
+  .btn-icon-pill .ic { width: 17px; height: 17px; }
+  #game-meta { display: none; }
+  #hints { display: none; }
+  .overlay.pop .panel { margin-bottom: calc(104px + var(--safe-b)); max-height: 74vh; }
+  .panel { max-height: 92vh; }
+  .page-head { padding: 8px 4px 10px; }
+  .page-head h2 { font-size: 17px; }
+}
+
+/* 手机竖屏：专门布局，保留全屏背景 + 横向列表 + 底部启动区 */
+@media (max-width: 640px) and (orientation: portrait) {
+  :root { --tile: 66px; --tile-gap: 10px; --pad-x: 18px; }
+  #app { padding-top: calc(10px + var(--safe-t)); }
+  #topbar { height: 44px; }
+  #mainnav { gap: 17px; }
+  .nav-tab { font-size: 15px; letter-spacing: .5px; }
+  #top-right { gap: 5px; }
+  .icon-btn { width: 33px; height: 33px; }
+  #btn-fullscreen { display: none; }
+  #avatar { width: 29px; height: 29px; font-size: 12px; margin-left: 2px; }
+  #clock { font-size: 13px; min-width: 42px; }
+  #tile-row-wrap { margin-top: 6px; }
+  #tile-row { padding: 16px 18px; margin-left: -18px; margin-right: -18px; }
+  .tile { border-radius: 11px; }
+  #game-title-line { margin-top: 10px; min-height: 30px; gap: 10px; }
+  #game-title { font-size: 20px; }
+  #game-tagline { font-size: 12px; }
+  #game-info { max-width: none; }
+  #game-logo { height: 54px; max-width: 78vw; margin-bottom: 10px; }
+  #game-wordmark { margin-bottom: 10px; }
+  #game-wordmark .wm-title { font-size: 30px; letter-spacing: 1.5px; }
+  #game-wordmark .wm-sub { font-size: 12px; letter-spacing: 4px; margin-top: 6px; }
+  #game-desc { font-size: 13px; }
+  #game-actions { margin-top: 16px; gap: 8px; }
+  .btn-primary { padding: 11px 20px; font-size: 13.5px; }
+  .btn-pill { padding: 9px 13px; font-size: 12px; }
+  .btn-icon-pill { width: 38px; height: 38px; }
+  .v-num { display: none; }
+  #game-meta { font-size: 11px; gap: 10px; }
+  #hints { display: none; }
+  .overlay { padding: calc(12px + var(--safe-t)) calc(12px + var(--safe-r)) calc(12px + var(--safe-b)) calc(12px + var(--safe-l)); }
+  .panel { max-height: 88vh; border-radius: 18px; }
+  .panel-head { padding: 18px 18px 10px; }
+  .panel-body { padding: 6px 18px 20px; }
+  .tabs { padding: 0 18px; overflow-x: auto; scrollbar-width: none; }
+  .tab { padding: 10px 12px; font-size: 13px; flex: none; }
+  .overlay.pop .panel { width: min(340px, calc(100vw - 24px)); margin: 0 0 calc(132px + var(--safe-b)) calc(18px + var(--safe-l)); }
+  .overlay.search-overlay { padding-top: calc(54px + var(--safe-t)); }
+  .search-results { grid-template-columns: 1fr; }
+  .card-grid { grid-template-columns: repeat(auto-fill, minmax(136px, 1fr)); gap: 13px; }
+  .media-grid { grid-template-columns: 1fr; }
+  .lab-grid { grid-template-columns: 1fr; }
+  .setting-row { padding: 13px 15px; gap: 12px; }
+  input[type="range"] { width: 110px; }
+  .page-head-tools { display: none; }
+  #launch-logo { height: 76px; }
+}
+
+/* 极窄竖屏 */
+@media (max-width: 360px) and (orientation: portrait) {
+  :root { --tile: 58px; --pad-x: 14px; }
+  #clock { display: none; }
+  #game-tagline { display: none; }
+}
+
+/* iOS 动态地址栏：优先使用动态视口单位 */
+@supports (height: 100dvh) {
+  #app, #bg, .overlay, #launch-screen { height: 100dvh; }
+}
+
+/* 触屏设备不显示 hover 放大残留 */
+@media (hover: none) {
+  .tile:hover { transform: scale(0.86); opacity: 0.78; }
+  .tile.selected:hover { transform: scale(1.12); }
+  .game-card:hover { transform: none; }
+}

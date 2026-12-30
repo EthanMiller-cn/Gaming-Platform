@@ -1,0 +1,193 @@
+{
+  "platform": {
+    "name": "GAME STATION",
+    "version": "1.2.0",
+    "owner": "Player",
+    "bgm": { "url": "", "title": "未配置背景音乐文件" }
+  },
+  "games": [
+    {
+      "id": "akari",
+      "title": "Akari",
+      "nameZh": "雨夜便利店",
+      "genre": { "zh": "沉浸式探索 / 环境模拟", "en": "Immersive Exploration / Ambient Sim" },
+      "description": {
+        "zh": "当城市逐渐沉睡，一家便利店依然亮着温暖的灯光。漫步在雨夜街头，聆听淅沥雨声，在细腻的光影与静谧的环境中，享受属于自己的片刻宁静。",
+        "en": "As the city drifts to sleep, one convenience store keeps its warm light on. Wander the rainy streets, listen to the soft rainfall, and enjoy a quiet moment of your own among gentle light and stillness."
+      },
+      "tags": { "zh": ["雨夜", "治愈", "都市", "自由探索"], "en": ["Rainy Night", "Cozy", "Urban", "Free Exploration"] },
+      "keywords": ["convenience", "store", "rain", "cozy", "akari", "便利店", "雨夜"],
+      "accent": "#f6b83c",
+      "accent2": "#1d2f5e",
+      "stage": "released",
+      "assets": {
+        "background": "assets/backgrounds/akari.webp",
+        "thumbnail": "assets/thumbs/akari.webp",
+        "logo": "",
+        "screenshots": []
+      },
+      "launch": { "url": "games/akari/index.html", "target": "self" },
+      "versions": [
+        { "channel": "latest", "label": { "zh": "最新版", "en": "Latest" }, "version": "", "date": "", "url": "", "notes": "" },
+        { "channel": "stable", "label": { "zh": "稳定版", "en": "Stable" }, "version": "", "date": "", "url": "", "notes": "" },
+        { "channel": "history", "label": { "zh": "历史版本", "en": "History" }, "version": "", "date": "", "url": "", "notes": "" },
+        { "channel": "experimental", "label": { "zh": "实验版", "en": "Experimental" }, "version": "", "date": "", "url": "", "notes": "" }
+      ],
+      "changelog": [],
+      "controls": { "zh": "", "en": "" },
+      "compatibility": null
+    },
+    {
+      "id": "cityfall",
+      "title": "CITYFALL",
+      "nameZh": "坠城",
+      "genre": { "zh": "动作射击 / Roguelite", "en": "Action Shooter / Roguelite" },
+      "description": {
+        "zh": "深入一座秩序崩塌的都市，在危机四伏的街区中探索与战斗。收集武器，突破敌人的封锁，在一次次充满未知的冒险中寻找生存的可能。",
+        "en": "Descend into a city where order has collapsed. Explore and fight through hostile blocks, scavenge weapons, break enemy lockouts, and search for a way to survive in every unpredictable run."
+      },
+      "tags": { "zh": ["都市", "战斗", "生存", "随机探索"], "en": ["Urban", "Combat", "Survival", "Procedural Runs"] },
+      "keywords": ["cityfall", "roguelite", "shooter", "action", "city", "坠城", "肉鸽"],
+      "accent": "#e07a2e",
+      "accent2": "#5c6675",
+      "stage": "released",
+      "assets": {
+        "background": "assets/backgrounds/cityfall.webp",
+        "thumbnail": "assets/thumbs/cityfall.webp",
+        "logo": "",
+        "screenshots": []
+      },
+      "launch": { "url": "games/cityfall/index.html", "target": "self" },
+      "versions": [
+        { "channel": "latest", "label": { "zh": "最新版", "en": "Latest" }, "version": "", "date": "", "url": "", "notes": "" },
+        { "channel": "stable", "label": { "zh": "稳定版", "en": "Stable" }, "version": "", "date": "", "url": "", "notes": "" },
+        { "channel": "history", "label": { "zh": "历史版本", "en": "History" }, "version": "", "date": "", "url": "", "notes": "" },
+        { "channel": "experimental", "label": { "zh": "实验版", "en": "Experimental" }, "version": "", "date": "", "url": "", "notes": "" }
+      ],
+      "changelog": [],
+      "controls": { "zh": "", "en": "" },
+      "compatibility": null
+    },
+    {
+      "id": "neon-apex",
+      "title": "NEON APEX",
+      "nameZh": "霓虹极速",
+      "genre": { "zh": "赛车竞速 / 自由驾驶", "en": "Racing / Free Drive" },
+      "description": {
+        "zh": "驾驶赛车穿梭于霓虹闪烁的夜间都市，在纵横交错的高速公路与湿润的赛道上挑战驾驶极限，感受速度、光影与自由交织的都市夜色。",
+        "en": "Race through a neon-lit midnight city, pushing your limits across elevated highways and rain-slicked asphalt — speed, light and freedom woven into one urban night."
+      },
+      "tags": { "zh": ["夜间都市", "高速公路", "漂移", "竞速"], "en": ["Night City", "Highway", "Drift", "Racing"] },
+      "keywords": ["racing", "neon", "city", "night", "apex", "drift", "霓虹", "赛车"],
+      "accent": "#38bdf8",
+      "accent2": "#7c3aed",
+      "stage": "released",
+      "assets": {
+        "background": "assets/backgrounds/neon-apex.webp",
+        "thumbnail": "assets/thumbs/neon-apex.webp",
+        "logo": "",
+        "screenshots": []
+      },
+      "launch": { "url": "games/neon-apex/index.html", "target": "self" },
+      "versions": [
+        { "channel": "latest", "label": { "zh": "最新版", "en": "Latest" }, "version": "", "date": "", "url": "", "notes": "" },
+        { "channel": "stable", "label": { "zh": "稳定版", "en": "Stable" }, "version": "", "date": "", "url": "", "notes": "" },
+        { "channel": "history", "label": { "zh": "历史版本", "en": "History" }, "version": "", "date": "", "url": "", "notes": "" },
+        { "channel": "experimental", "label": { "zh": "实验版", "en": "Experimental" }, "version": "", "date": "", "url": "", "notes": "" }
+      ],
+      "changelog": [],
+      "controls": { "zh": "", "en": "" },
+      "compatibility": null
+    },
+    {
+      "id": "last-train",
+      "title": "LAST TRAIN",
+      "nameZh": "末班车",
+      "genre": { "zh": "第一人称射击 / 生存撤离", "en": "First-Person Shooter / Survival Extraction" },
+      "description": {
+        "zh": "深入被黑暗笼罩的地下地铁站，在危机四伏的站台与隧道中展开行动。搜寻补给、抵御敌人、恢复设施并完成任务，在最后一班列车驶离之前成功撤离。",
+        "en": "Operate deep inside a darkened underground metro station. Search for supplies, hold off hostiles, restore facilities and complete objectives — extract before the last train pulls away."
+      },
+      "tags": { "zh": ["地下地铁站", "战术射击", "生存", "撤离"], "en": ["Metro Station", "Tactical Shooter", "Survival", "Extraction"] },
+      "keywords": ["subway", "metro", "fps", "shooter", "extraction", "survival", "地铁", "末班车"],
+      "accent": "#c23a4b",
+      "accent2": "#6b7482",
+      "stage": "released",
+      "assets": {
+        "background": "assets/backgrounds/last-train.webp",
+        "thumbnail": "assets/thumbs/last-train.webp",
+        "logo": "",
+        "screenshots": []
+      },
+      "launch": { "url": "games/last-train/index.html", "target": "self" },
+      "versions": [
+        { "channel": "latest", "label": { "zh": "最新版", "en": "Latest" }, "version": "", "date": "", "url": "", "notes": "" },
+        { "channel": "stable", "label": { "zh": "稳定版", "en": "Stable" }, "version": "", "date": "", "url": "", "notes": "" },
+        { "channel": "history", "label": { "zh": "历史版本", "en": "History" }, "version": "", "date": "", "url": "", "notes": "" },
+        { "channel": "experimental", "label": { "zh": "实验版", "en": "Experimental" }, "version": "", "date": "", "url": "", "notes": "" }
+      ],
+      "changelog": [],
+      "controls": { "zh": "", "en": "" },
+      "compatibility": null
+    },
+    {
+      "id": "ultra-water",
+      "hidden": true,
+      "title": "Ultra Water",
+      "nameZh": "热带海岛与海洋探索",
+      "genre": { "zh": "探索 / 开放世界", "en": "Exploration / Open World" },
+      "description": {
+        "zh": "潜入清澈的热带海域，探索海岛、珊瑚与未知的深蓝。（未完成项目，暂不展示）",
+        "en": "Dive into clear tropical waters and explore islands, coral and the unknown deep blue. (Unfinished project, hidden for now.)"
+      },
+      "tags": { "zh": ["探索", "海洋", "开放世界"], "en": ["Exploration", "Ocean", "Open World"] },
+      "keywords": ["ocean", "island", "tropical", "explore", "water"],
+      "accent": "#22d3ee",
+      "accent2": "#0e7490",
+      "stage": "dev",
+      "assets": {
+        "background": "assets/backgrounds/ultra-water.svg",
+        "thumbnail": "assets/thumbs/ultra-water.svg",
+        "logo": "assets/logos/ultra-water.svg",
+        "screenshots": []
+      },
+      "launch": { "url": "", "target": "self" },
+      "versions": [],
+      "changelog": [],
+      "controls": { "zh": "", "en": "" },
+      "compatibility": null
+    },
+    {
+      "id": "after-neon",
+      "hidden": true,
+      "title": "After Neon",
+      "nameZh": "霓虹之后",
+      "genre": { "zh": "Roguelike / 动作", "en": "Roguelike / Action" },
+      "description": {
+        "zh": "霓虹熄灭之后，每一次深入都是全新的组合与抉择。（未完成项目，暂不展示）",
+        "en": "After the neon fades, every descent brings new combinations and choices. (Unfinished project, hidden for now.)"
+      },
+      "tags": { "zh": ["肉鸽", "Roguelike", "动作"], "en": ["Roguelike", "Action"] },
+      "keywords": ["roguelike", "rogue", "action", "after", "neon"],
+      "accent": "#f43f5e",
+      "accent2": "#881337",
+      "stage": "dev",
+      "assets": {
+        "background": "assets/backgrounds/after-neon.svg",
+        "thumbnail": "assets/thumbs/after-neon.svg",
+        "logo": "assets/logos/after-neon.svg",
+        "screenshots": []
+      },
+      "launch": { "url": "", "target": "self" },
+      "versions": [],
+      "changelog": [],
+      "controls": { "zh": "", "en": "" },
+      "compatibility": null
+    }
+  ],
+  "experiments": [],
+  "media": {
+    "videos": [],
+    "creations": []
+  }
+}

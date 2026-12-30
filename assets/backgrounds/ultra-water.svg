@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">
+  <defs>
+    <linearGradient id="base" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#032a3a"/><stop offset="0.55" stop-color="#065a72"/><stop offset="1" stop-color="#032a3a"/>
+    </linearGradient>
+    <radialGradient id="glowA" cx="0.72" cy="0.3" r="0.65">
+      <stop offset="0" stop-color="#12b5c9" stop-opacity="0.55"/><stop offset="1" stop-color="#12b5c9" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowB" cx="0.2" cy="0.85" r="0.6">
+      <stop offset="0" stop-color="#7fe7dc" stop-opacity="0.3"/><stop offset="1" stop-color="#7fe7dc" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1920" height="1080" fill="url(#base)"/>
+  <rect width="1920" height="1080" fill="url(#glowA)"/>
+  <rect width="1920" height="1080" fill="url(#glowB)"/>
+  <g stroke="#ffffff" stroke-opacity="0.05" stroke-width="2">
+    <path d="M0 860 L1920 700"/><path d="M0 940 L1920 820"/><path d="M0 1020 L1920 940"/>
+  </g>
+  <g font-family="Segoe UI, Arial, sans-serif" fill="#ffffff">
+    <text x="960" y="500" text-anchor="middle" font-size="72" font-weight="700" opacity="0.16" letter-spacing="14">Ultra Water</text>
+    <text x="960" y="560" text-anchor="middle" font-size="26" opacity="0.35" letter-spacing="6">占位背景 · PLACEHOLDER · 请替换 assets/backgrounds/ultra-water.*</text>
+  </g>
+</svg>

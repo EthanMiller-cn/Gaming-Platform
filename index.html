@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>GAME STATION · 个人游戏平台</title>
+  <meta name="description" content="PS5 风格的个人游戏平台：集中展示、管理和启动独立游戏与数字作品。">
+  <meta name="theme-color" content="#05070d">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="GameStation">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/home.css">
+  <link rel="stylesheet" href="css/overlays.css">
+  <link rel="stylesheet" href="css/pages.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <!-- 线性图标 sprite -->
+  <svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true">
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.8-3.8"/></symbol>
+    <symbol id="i-gear" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"/></symbol>
+    <symbol id="i-expand" viewBox="0 0 24 24"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path d="M7 4.5v15l13-7.5z" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 20.5s-8-4.9-8-10.4C4 6.9 6.4 5 8.6 5c1.5 0 2.7.8 3.4 2 .7-1.2 1.9-2 3.4-2C17.6 5 20 6.9 20 10.1c0 5.5-8 10.4-8 10.4z"/></symbol>
+    <symbol id="i-heart-fill" viewBox="0 0 24 24"><path d="M12 20.5s-8-4.9-8-10.4C4 6.9 6.4 5 8.6 5c1.5 0 2.7.8 3.4 2 .7-1.2 1.9-2 3.4-2C17.6 5 20 6.9 20 10.1c0 5.5-8 10.4-8 10.4z" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="i-dots" viewBox="0 0 24 24"><circle cx="5" cy="12" r="1.6" fill="currentColor" stroke="none"/><circle cx="12" cy="12" r="1.6" fill="currentColor" stroke="none"/><circle cx="19" cy="12" r="1.6" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="i-chev-down" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></symbol>
+    <symbol id="i-chev-left" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+    <symbol id="i-grid" viewBox="0 0 24 24"><rect x="4" y="4" width="7" height="7" rx="1.5"/><rect x="13" y="4" width="7" height="7" rx="1.5"/><rect x="4" y="13" width="7" height="7" rx="1.5"/><rect x="13" y="13" width="7" height="7" rx="1.5"/></symbol>
+    <symbol id="i-gamepad" viewBox="0 0 24 24"><path d="M7 8h10a5 5 0 0 1 4.9 6l-.7 3.4a2.6 2.6 0 0 1-4.6 1L14.8 16H9.2l-1.8 2.4a2.6 2.6 0 0 1-4.6-1L2.1 14A5 5 0 0 1 7 8z"/><path d="M8 11v3M6.5 12.5h3"/><circle cx="16" cy="11.5" r=".8" fill="currentColor" stroke="none"/><circle cx="18" cy="13.5" r=".8" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="i-film" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 5v14M17 5v14M3 9h4M3 15h4M17 9h4M17 15h4"/></symbol>
+    <symbol id="i-flask" viewBox="0 0 24 24"><path d="M10 3v6L4.5 18a2 2 0 0 0 1.8 3h11.4a2 2 0 0 0 1.8-3L14 9V3"/><path d="M8.5 3h7M7.5 14h9"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 4v11M7 11l5 5 5-5M4 20h16"/></symbol>
+    <symbol id="i-upload" viewBox="0 0 24 24"><path d="M12 15V4M7 8l5-5 5 5M4 20h16"/></symbol>
+    <symbol id="i-trash" viewBox="0 0 24 24"><path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13M10 11v6M14 11v6"/></symbol>
+    <symbol id="i-refresh" viewBox="0 0 24 24"><path d="M20 12a8 8 0 1 1-2.3-5.6M20 3v4h-4"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7"/></symbol>
+    <symbol id="i-warn" viewBox="0 0 24 24"><path d="M12 3l10 17H2z"/><path d="M12 10v4.5"/><circle cx="12" cy="17.2" r=".8" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5"/><circle cx="12" cy="8" r=".8" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="i-image" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M3 17l5-4 4 3 4-4 5 5"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></symbol>
+    <symbol id="i-music" viewBox="0 0 24 24"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></symbol>
+    <symbol id="i-volume" viewBox="0 0 24 24"><path d="M11 5L6 9H2v6h4l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13"/></symbol>
+  </svg>
+
+  <!-- 全屏动态背景 -->
+  <div id="bg" aria-hidden="true">
+    <div class="bg-layer" id="bgA"><div class="bg-img"></div></div>
+    <div class="bg-layer" id="bgB"><div class="bg-img"></div></div>
+    <div class="bg-shade"></div>
+    <div id="accent-wash"></div>
+    <div id="accent-wash2"></div>
+  </div>
+
+  <div id="app">
+    <header id="topbar">
+      <nav id="mainnav" aria-label="主导航">
+        <button class="nav-tab active" data-page="games" data-i18n="nav.games">游戏</button>
+        <button class="nav-tab" data-page="media" data-i18n="nav.media">媒体</button>
+        <button class="nav-tab" data-page="lab" data-i18n="nav.lab">实验室</button>
+      </nav>
+      <div id="top-right">
+        <button id="btn-search" class="icon-btn" data-i18n-title="top.search" title="搜索" aria-label="搜索"><svg class="ic"><use href="#i-search"/></svg></button>
+        <button id="btn-settings" class="icon-btn" data-i18n-title="top.settings" title="设置" aria-label="设置"><svg class="ic"><use href="#i-gear"/></svg></button>
+        <button id="btn-fullscreen" class="icon-btn" data-i18n-title="top.fullscreen" title="全屏" aria-label="全屏"><svg class="ic"><use href="#i-expand"/></svg></button>
+        <div id="avatar" title="Player">P</div>
+        <div id="clock" aria-live="off">--:--</div>
+      </div>
+    </header>
+
+    <main id="stage">
+      <!-- 主界面 -->
+      <section id="page-games" class="page active" aria-label="游戏">
+        <div id="tile-row-wrap">
+          <div id="tile-row" role="listbox" aria-label="游戏列表"></div>
+        </div>
+        <div id="game-title-line">
+          <h1 id="game-title">—</h1>
+          <span id="game-tagline"></span>
+        </div>
+        <div id="game-info">
+          <img id="game-logo" alt="" draggable="false" hidden>
+          <div id="game-wordmark" hidden>
+            <span class="wm-title"></span>
+            <span class="wm-sub"></span>
+          </div>
+          <p id="game-desc"></p>
+          <div id="game-actions">
+            <button id="btn-play" class="btn-primary"><svg class="ic"><use href="#i-play"/></svg><span data-i18n="home.play">开始游戏</span></button>
+            <button id="btn-version" class="btn-pill"><span id="version-label">最新版</span><svg class="ic ic-s"><use href="#i-chev-down"/></svg></button>
+            <button id="btn-fav" class="btn-icon-pill" aria-label="收藏"><svg class="ic"><use href="#i-heart"/></svg></button>
+            <button id="btn-more" class="btn-icon-pill" data-i18n-title="home.more" title="更多" aria-label="更多"><svg class="ic"><use href="#i-dots"/></svg></button>
+          </div>
+          <div id="game-meta"></div>
+        </div>
+      </section>
+
+      <!-- 游戏库 -->
+      <section id="page-library" class="page" aria-label="游戏库">
+        <div class="page-head">
+          <button class="back-btn" data-back><svg class="ic"><use href="#i-chev-left"/></svg><span data-i18n="common.back">返回</span></button>
+          <h2 data-i18n="library.title">游戏库</h2>
+          <div class="page-head-tools">
+            <label class="sort-label"><span data-i18n="library.sort">排序</span>
+              <select id="library-sort">
+                <option value="default" data-i18n="library.sortDefault">默认</option>
+                <option value="recent" data-i18n="library.sortRecent">最近游玩</option>
+                <option value="name" data-i18n="library.sortName">名称</option>
+              </select>
+            </label>
+          </div>
+        </div>
+        <div id="library-grid" class="card-grid"></div>
+      </section>
+
+      <!-- 媒体 -->
+      <section id="page-media" class="page" aria-label="媒体">
+        <div class="page-head">
+          <button class="back-btn" data-back><svg class="ic"><use href="#i-chev-left"/></svg><span data-i18n="common.back">返回</span></button>
+          <h2 data-i18n="media.title">媒体</h2>
+        </div>
+        <div id="media-body"></div>
+      </section>
+
+      <!-- 实验室 -->
+      <section id="page-lab" class="page" aria-label="实验室">
+        <div class="page-head">
+          <button class="back-btn" data-back><svg class="ic"><use href="#i-chev-left"/></svg><span data-i18n="common.back">返回</span></button>
+          <h2 data-i18n="lab.title">实验室</h2>
+        </div>
+        <div id="lab-body"></div>
+      </section>
+
+      <!-- 设置 -->
+      <section id="page-settings" class="page" aria-label="设置">
+        <div class="page-head">
+          <button class="back-btn" data-back><svg class="ic"><use href="#i-chev-left"/></svg><span data-i18n="common.back">返回</span></button>
+          <h2 data-i18n="settings.title">设置</h2>
+        </div>
+        <div id="settings-body"></div>
+      </section>
+    </main>
+
+    <footer id="hints" aria-hidden="true"></footer>
+  </div>
+
+  <div id="overlay-root"></div>
+  <div id="toast-root" aria-live="polite"></div>
+
+  <!-- 启动过渡 -->
+  <div id="launch-screen" aria-hidden="true">
+    <div class="launch-glow"></div>
+    <img id="launch-logo" alt="">
+    <div id="launch-title"></div>
+    <div class="launch-bar"><div class="launch-bar-fill"></div></div>
+    <div id="launch-status" data-i18n="launch.starting">正在启动…</div>
+  </div>
+
+  <div id="boot-error" hidden>
+    <div class="boot-error-panel">
+      <svg class="ic ic-l"><use href="#i-warn"/></svg>
+      <h2>配置加载失败</h2>
+      <p>无法读取 <code>data/games.json</code>。请通过 HTTP 服务访问本平台（例如在项目目录运行 <code>python -m http.server 8080</code>），不要直接双击以 file:// 方式打开。</p>
+      <p id="boot-error-detail"></p>
+    </div>
+  </div>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
